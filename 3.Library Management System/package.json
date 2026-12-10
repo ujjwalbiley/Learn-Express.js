@@ -1,0 +1,25 @@
+{
+  "name": "3.library-management-system",
+  "version": "1.0.0",
+  "description": "This Is A Library Management API Backend For The Management Of Users And The Books",
+  "homepage": "https://github.com/ujjwalbiley/Library-Management-System#readme",
+  "bugs": {
+    "url": "https://github.com/ujjwalbiley/Library-Management-System/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ujjwalbiley/Library-Management-System.git"
+  },
+  "license": "ISC",
+  "author": "Ujjawal Biley",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "nodemon": "^3.1.14"
+  }
+}
